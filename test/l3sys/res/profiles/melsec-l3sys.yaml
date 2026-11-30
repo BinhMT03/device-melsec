@@ -1,0 +1,24 @@
+name: melsec-l3sys
+manufacturer: Mitsubishi Electric
+description: L3-sys test profile (WI-16); same addresses on every family
+labels: [l3sys]
+deviceResources:
+  - name: Word
+    properties: { valueType: Int16, readWrite: RW }
+    attributes: { device: D, address: "7000" }
+  - name: Real
+    properties: { valueType: Float32, readWrite: RW }
+    attributes: { device: D, address: "7002" }
+  - name: Text
+    properties: { valueType: String, readWrite: RW }
+    attributes: { device: D, address: "7004", length: 2 }
+  - name: Flag
+    properties: { valueType: Bool, readWrite: RW }
+    attributes: { device: M, address: "7000" }
+deviceCommands:
+  - name: Block
+    readWrite: RW
+    resourceOperations:
+      - { deviceResource: Word }
+      - { deviceResource: Real }
+      - { deviceResource: Flag }

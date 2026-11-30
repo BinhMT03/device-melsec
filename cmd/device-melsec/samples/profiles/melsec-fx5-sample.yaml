@@ -1,0 +1,27 @@
+# Sample profile for MELSEC iQ-F FX5 (Family=iQ-F). X/Y are rejected on iQ-F in v1 (WI-19, OQ-11).
+name: melsec-fx5-sample
+manufacturer: Mitsubishi Electric
+model: iQ-F
+description: Sample points on an FX5 CPU (3E)
+labels: [sample]
+deviceResources:
+  - name: Speed
+    properties: { valueType: Int16, readWrite: RW, units: rpm }
+    attributes: { device: D, address: "100" }
+  - name: Temperature
+    properties: { valueType: Float32, readWrite: RW, units: degC }
+    attributes: { device: D, address: "102" }
+  - name: Running
+    properties: { valueType: Bool, readWrite: RW }
+    attributes: { device: M, address: "100" }
+  - name: Alarm
+    description: bit 3 of D200 (bit-in-word is read-only)
+    properties: { valueType: Bool, readWrite: R }
+    attributes: { device: D, address: "200", bit: 3 }
+deviceCommands:
+  - name: Process
+    readWrite: R
+    resourceOperations:
+      - { deviceResource: Speed }
+      - { deviceResource: Temperature }
+      - { deviceResource: Running }

@@ -1,0 +1,35 @@
+# Sample devices, one per family. They point at melsec-plcsim on 127.0.0.1 (ports used by test/l3sys/run.sh);
+# for a real PLC change Address, Port and the properties set on the PLC (docs/guides/plc-setup.md).
+deviceList:
+  - name: sample-iqr
+    profileName: melsec-iqr-sample
+    description: iQ-R CPU built-in port, 3E binary TCP
+    labels: [sample]
+    protocols:
+      melsec: { Address: 127.0.0.1, Port: "15001", Family: iQ-R, Frame: 3E, Transport: tcp, DataCode: binary, HealthCheckInterval: 30s }
+    autoEvents:
+      - { interval: 10s, onChange: true, sourceName: Process }
+  - name: sample-q
+    profileName: melsec-ql-sample
+    description: QnUDV built-in port, 4E binary TCP
+    labels: [sample]
+    protocols:
+      melsec: { Address: 127.0.0.1, Port: "15002", Family: Q, Module: QnUDV, Frame: 4E, Transport: tcp, DataCode: binary, HealthCheckInterval: 30s }
+  - name: sample-l
+    profileName: melsec-ql-sample
+    description: L CPU built-in port, 3E ASCII UDP
+    labels: [sample]
+    protocols:
+      melsec: { Address: 127.0.0.1, Port: "15003", Family: L, Frame: 3E, Transport: udp, DataCode: ascii, HealthCheckInterval: 30s }
+  - name: sample-fx5
+    profileName: melsec-fx5-sample
+    description: FX5U built-in port, 3E binary TCP
+    labels: [sample]
+    protocols:
+      melsec: { Address: 127.0.0.1, Port: "15004", Family: iQ-F, Frame: 3E, Transport: tcp, DataCode: binary, HealthCheckInterval: 30s }
+  - name: sample-fx3
+    profileName: melsec-fx3-sample
+    description: FX3U + FX3U-ENET-ADP, 1E binary TCP
+    labels: [sample]
+    protocols:
+      melsec: { Address: 127.0.0.1, Port: "15000", Family: FX3, Frame: 1E, HealthCheckInterval: 30s }

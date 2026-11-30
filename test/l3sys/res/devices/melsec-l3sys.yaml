@@ -1,0 +1,23 @@
+deviceList:
+  - name: plc-iqr
+    profileName: melsec-l3sys
+    description: in-repo simulator, preset iqr, 3E binary TCP
+    protocols:
+      melsec: { Address: 127.0.0.1, Port: "15001", Family: iQ-R, Frame: 3E, Transport: tcp, DataCode: binary }
+  - name: plc-fx3
+    profileName: melsec-l3sys
+    description: in-repo simulator, preset fx3, 1E binary TCP
+    protocols:
+      melsec: { Address: 127.0.0.1, Port: "15000", Family: FX3, Frame: 1E }
+    autoEvents:
+      - { interval: 1s, onChange: false, sourceName: Word }
+  - name: plc-dead
+    profileName: melsec-l3sys
+    description: run.sh listener that accepts TCP and never answers (REQ-33)
+    protocols:
+      melsec: { Address: 127.0.0.1, Port: "15009", Family: iQ-R, Frame: 3E, Transport: tcp, DataCode: binary }
+  - name: plc-refused
+    profileName: melsec-l3sys
+    description: nothing listens on this port, so every dial fails (REQ-18 DOWN)
+    protocols:
+      melsec: { Address: 127.0.0.1, Port: "15010", Family: iQ-R, Frame: 3E, Transport: tcp, DataCode: binary }

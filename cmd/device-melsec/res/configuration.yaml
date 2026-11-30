@@ -1,0 +1,39 @@
+Writable:
+  LogLevel: INFO
+  Reading:
+    ReadingUnits: true
+  Telemetry:
+    Metrics:
+      # All service's custom metric names must be present in this list. All common metric names are in the Common Config
+      ReadCommandsExecuted: true
+Service:
+  Host: "localhost"
+  Port: 59998 # Device service are assigned the 599xx range
+  StartupMsg: device melsec started
+
+MessageBus:
+  Optional:
+    ClientId: device-melsec
+
+# Cap on in-flight MQTT command requests; <= 0 uses built-in default (32).
+MaxConcurrentCommands: 32
+
+Device:
+  AsyncBufferSize: 1
+  # These have common values (currently), but must be here for service local env overrides to apply when customized
+  ProfilesDir: ./res/profiles
+  DevicesDir: ./res/devices
+  # Only needed if device service implements auto provisioning
+  ProvisionWatchersDir: ./res/provisionwatchers
+  Discovery:
+    Enabled: false
+    Interval: "30s"
+  AutoEvents:
+    # If set to true, only updated readings compared to the previous event are included in the generated auto event
+    SendChangedReadingsOnly: false
+
+# Driver settings (docs/spec/06-service-requirements.md §2.2); read once at start, a restart applies changes.
+MelsecCustom:
+  MaxGap: 0
+  ReconnectBackoffMin: 1s
+  ReconnectBackoffMax: 30s

@@ -1,0 +1,7 @@
+# Build context for the Dockerfile: sources only, no manuals, binaries or logs.
+.git
+.manuals
+coverage.out
+dist
+docs
+cmd/device-melsec/device-melsec

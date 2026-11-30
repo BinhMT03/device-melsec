@@ -1,0 +1,16 @@
+*~
+*.log
+cmd/device-melsec/device-melsec
+glide.lock
+vendor
+.idea
+*.iml
+.vscode
+coverage.out
+*.snap
+prime/
+squashfs-root/
+
+# Official Mitsubishi manuals (copyrighted, not redistributed)
+.manuals/
+dist/

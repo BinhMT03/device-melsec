@@ -1,0 +1,62 @@
+# L3-sys (WI-16): EdgeX 4.0.1 core, no security, MessageBus on NATS.
+# Derived from edgexfoundry/edgex-compose odessa docker-compose-no-secty.yml (Apache-2.0),
+# trimmed to what the device service needs; ports bound to 127.0.0.1 only.
+name: melsec-l3sys
+x-bus: &bus
+  EDGEX_SECURITY_SECRET_STORE: "false"
+services:
+  nats:
+    image: nats:2.10.29-alpine
+    container_name: l3sys-nats
+    hostname: edgex-nats-server
+    command: ["-js"]
+    ports: ["127.0.0.1:${L3SYS_NATS_PORT:-4222}:4222"]
+  database:
+    image: postgres:16.3-alpine
+    container_name: l3sys-postgres
+    hostname: edgex-postgres
+    environment:
+      POSTGRES_DB: edgex_db
+      POSTGRES_PASSWORD: postgres
+    tmpfs: [/var/lib/postgresql/data, /run]
+  core-keeper:
+    image: melsec-l3sys/core-keeper:4.0.1-nats # built per run.sh
+    container_name: l3sys-core-keeper
+    hostname: edgex-core-keeper
+    depends_on: [database, nats]
+    environment:
+      <<: *bus
+      DATABASE_HOST: edgex-postgres
+      MESSAGEBUS_AUTHMODE: none
+      MESSAGEBUS_HOST: edgex-nats-server
+      MESSAGEBUS_PORT: "4222"
+      MESSAGEBUS_PROTOCOL: tcp
+      MESSAGEBUS_SECRETNAME: ""
+      MESSAGEBUS_TYPE: nats-core
+      SERVICE_HOST: edgex-core-keeper
+    ports: ["127.0.0.1:59890:59890"]
+  core-common-config-bootstrapper:
+    image: edgexfoundry/core-common-config-bootstrapper:4.0.1
+    container_name: l3sys-config-bootstrapper
+    command: ["/core-common-config-bootstrapper", "--registry", "-cp=keeper.http://edgex-core-keeper:59890"]
+    depends_on: [core-keeper]
+    environment:
+      <<: *bus
+      ALL_SERVICES_DATABASE_HOST: edgex-postgres
+      ALL_SERVICES_MESSAGEBUS_HOST: edgex-nats-server
+      ALL_SERVICES_MESSAGEBUS_PORT: "4222"
+      ALL_SERVICES_MESSAGEBUS_PROTOCOL: tcp
+      ALL_SERVICES_MESSAGEBUS_TYPE: nats-core
+      ALL_SERVICES_REGISTRY_HOST: edgex-core-keeper
+      DEVICE_SERVICES_CLIENTS_CORE_METADATA_HOST: edgex-core-metadata
+  core-metadata:
+    image: melsec-l3sys/core-metadata:4.0.1-nats # built per run.sh
+    container_name: l3sys-core-metadata
+    hostname: edgex-core-metadata
+    command: ["--registry", "-cp=keeper.http://edgex-core-keeper:59890"]
+    depends_on: [core-keeper, database, core-common-config-bootstrapper]
+    restart: on-failure
+    environment:
+      <<: *bus
+      SERVICE_HOST: edgex-core-metadata
+    ports: ["127.0.0.1:59881:59881"]

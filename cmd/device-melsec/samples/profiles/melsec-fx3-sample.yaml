@@ -1,0 +1,31 @@
+# Sample profile for FX3U/FX3UC with FX3U-ENET-ADP (Family=FX3, 1E binary). X/Y addresses are octal.
+name: melsec-fx3-sample
+manufacturer: Mitsubishi Electric
+model: FX3U
+description: Sample points on an FX3U via FX3U-ENET-ADP (1E)
+labels: [sample]
+deviceResources:
+  - name: Speed
+    properties: { valueType: Int16, readWrite: RW, units: rpm }
+    attributes: { device: D, address: "100" }
+  - name: Temperature
+    properties: { valueType: Float32, readWrite: RW, units: degC }
+    attributes: { device: D, address: "102" }
+  - name: Running
+    properties: { valueType: Bool, readWrite: RW }
+    attributes: { device: M, address: "100" }
+  - name: StartButton
+    description: input X17 (octal address)
+    properties: { valueType: Bool, readWrite: R }
+    attributes: { device: X, address: "17" }
+  - name: HighCounter
+    description: 32-bit counter CN200 (CN200 and up are 32-bit on FX3)
+    properties: { valueType: Int32, readWrite: R }
+    attributes: { device: CN, address: "200" }
+deviceCommands:
+  - name: Process
+    readWrite: R
+    resourceOperations:
+      - { deviceResource: Speed }
+      - { deviceResource: Temperature }
+      - { deviceResource: Running }

@@ -1,0 +1,36 @@
+# Sample profile for MELSEC-Q and MELSEC-L (Family=Q or L). Attributes: docs/guides/user-guide.md §4.
+name: melsec-ql-sample
+manufacturer: Mitsubishi Electric
+model: Q / L
+description: Sample points on a Q or L CPU (3E, Q/L subcommands)
+labels: [sample]
+deviceResources:
+  - name: Speed
+    properties: { valueType: Int16, readWrite: RW, units: rpm }
+    attributes: { device: D, address: "100" }
+  - name: Temperature
+    properties: { valueType: Float32, readWrite: RW, units: degC }
+    attributes: { device: D, address: "102" }
+  - name: Running
+    properties: { valueType: Bool, readWrite: RW }
+    attributes: { device: M, address: "100" }
+  - name: Alarm
+    description: bit 3 of D200 (bit-in-word is read-only)
+    properties: { valueType: Bool, readWrite: R }
+    attributes: { device: D, address: "200", bit: 3 }
+  - name: StartButton
+    description: input X1F (hexadecimal address)
+    properties: { valueType: Bool, readWrite: R }
+    attributes: { device: X, address: "1F" }
+  - name: Inputs
+    description: X0-XF as one word (bit device head on a multiple of 16)
+    properties: { valueType: Uint16, readWrite: R }
+    attributes: { device: X, address: "0" }
+deviceCommands:
+  - name: Process
+    readWrite: R
+    resourceOperations:
+      - { deviceResource: Speed }
+      - { deviceResource: Temperature }
+      - { deviceResource: Running }
+      - { deviceResource: Alarm }
