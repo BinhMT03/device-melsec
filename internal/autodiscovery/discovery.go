@@ -13,10 +13,10 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/container"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/controller/http/correlation"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/utils"
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/interfaces"
+	"github.com/BinhMT03/device-melsec/internal/container"
+	"github.com/BinhMT03/device-melsec/internal/controller/http/correlation"
+	"github.com/BinhMT03/device-melsec/internal/utils"
+	"github.com/BinhMT03/device-melsec/pkg/interfaces"
 	bootstrapContainer "github.com/edgexfoundry/go-mod-bootstrap/v4/bootstrap/container"
 	"github.com/edgexfoundry/go-mod-bootstrap/v4/di"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/common"

@@ -16,8 +16,8 @@ import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/errors"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/models"
 
-	sdkCommon "github.com/edgexfoundry/device-sdk-go/v4/internal/common"
-	sdkModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	sdkCommon "github.com/BinhMT03/device-melsec/internal/common"
+	sdkModels "github.com/BinhMT03/device-melsec/pkg/models"
 )
 
 const (

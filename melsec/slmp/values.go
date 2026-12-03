@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package slmp
 
 // Value encoding shared by response data and write data [SLMP §5.2 p.41-43, 51].

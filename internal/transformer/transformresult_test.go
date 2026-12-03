@@ -15,7 +15,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	"github.com/BinhMT03/device-melsec/pkg/models"
 )
 
 func Test_transformReadBase(t *testing.T) {

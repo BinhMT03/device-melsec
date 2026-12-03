@@ -16,8 +16,8 @@ import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/models"
 	"github.com/panjf2000/ants/v2"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/cache"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/container"
+	"github.com/BinhMT03/device-melsec/internal/cache"
+	"github.com/BinhMT03/device-melsec/internal/container"
 )
 
 type manager struct {

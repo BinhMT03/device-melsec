@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package blackbox
 
 // Integration over real sockets: write via 1401/1402, read back via 0401/0403, over TCP and UDP, binary and ASCII,
@@ -7,7 +9,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 func TestIntegrationRoundTrip(t *testing.T) {

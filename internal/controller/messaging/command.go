@@ -19,9 +19,9 @@ import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/errors"
 	"github.com/edgexfoundry/go-mod-messaging/v4/pkg/types"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/application"
-	sdkCommon "github.com/edgexfoundry/device-sdk-go/v4/internal/common"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/container"
+	"github.com/BinhMT03/device-melsec/internal/application"
+	sdkCommon "github.com/BinhMT03/device-melsec/internal/common"
+	"github.com/BinhMT03/device-melsec/internal/container"
 )
 
 // defaultMaxConcurrentCommands caps in-flight MQTT command requests so a single slow or

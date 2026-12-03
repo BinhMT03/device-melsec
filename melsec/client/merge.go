@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 // File merge.go: the REQ-13 read planner (design §3.4, gap G-11; spec/03 §4.3, spec/04 §6, §7.4, spec/06 §2.2).
 
 package client

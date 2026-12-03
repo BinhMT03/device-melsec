@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package blackbox
 
 // Regression tests for simulator bugs found by black-box testing.
@@ -6,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // Regression (S-28): busy used to be cleared after the reply was written, so a client answering at once could be

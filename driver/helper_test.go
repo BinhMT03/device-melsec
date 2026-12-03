@@ -8,7 +8,7 @@ import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/clients/logger"
 	"github.com/stretchr/testify/mock"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/interfaces/mocks"
+	"github.com/BinhMT03/device-melsec/pkg/interfaces/mocks"
 )
 
 // newMockSDK returns a mock SDK whose LoadCustomConfig fills ServiceConfig with custom.

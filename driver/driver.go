@@ -12,8 +12,8 @@ import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/clients/logger"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/models"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/interfaces"
-	sdkModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	"github.com/BinhMT03/device-melsec/pkg/interfaces"
+	sdkModels "github.com/BinhMT03/device-melsec/pkg/models"
 )
 
 var _ interfaces.ProtocolDriver = (*Driver)(nil)

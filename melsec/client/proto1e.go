@@ -1,10 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package client
 
 import (
 	"errors"
 	"fmt"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/mc1e"
+	"github.com/BinhMT03/device-melsec/melsec/mc1e"
 )
 
 var cmds1e = map[OpKind]mc1e.Command{OpReadBits: mc1e.ReadBits, OpReadWords: mc1e.ReadWords,

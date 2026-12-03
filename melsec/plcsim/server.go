@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package plcsim
 
 import (
@@ -5,7 +7,7 @@ import (
 	"io"
 	"net"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // ListenTCP serves SLMP over TCP; addr ":0" is allowed. It returns the bound address.

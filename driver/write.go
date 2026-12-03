@@ -13,8 +13,8 @@ import (
 
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/models"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/client"
-	sdkModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	"github.com/BinhMT03/device-melsec/melsec/client"
+	sdkModels "github.com/BinhMT03/device-melsec/pkg/models"
 )
 
 // write implements HandleWriteCommands (design §3.5): one client call per parameter, in order, no merging. An error

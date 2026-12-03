@@ -16,9 +16,9 @@ import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/common"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/models"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/cache"
-	sdkCommon "github.com/edgexfoundry/device-sdk-go/v4/internal/common"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/container"
+	"github.com/BinhMT03/device-melsec/internal/cache"
+	sdkCommon "github.com/BinhMT03/device-melsec/internal/common"
+	"github.com/BinhMT03/device-melsec/internal/container"
 )
 
 func deviceReturn(deviceName string, dic *di.Container) {

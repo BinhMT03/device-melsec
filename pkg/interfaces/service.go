@@ -13,7 +13,7 @@ import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/clients/logger"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/models"
 
-	sdkModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	sdkModels "github.com/BinhMT03/device-melsec/pkg/models"
 
 	"github.com/labstack/echo/v4"
 )

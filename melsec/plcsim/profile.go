@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 // Package plcsim is an in-process SLMP/MC PLC simulator for test level L2 (docs/design/plc-simulator.md).
 // It reproduces our reading of the manuals, not PLC behaviour: every SIM-CHOICE comment marks a case the manuals do
 // not document. Passing against it proves "passes L2", never "works on PLC X".
@@ -6,8 +8,8 @@ package plcsim
 import (
 	"fmt"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/mc1e"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/mc1e"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // Profile describes one PLC family/module (design §3.2).

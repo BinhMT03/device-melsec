@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package blackbox
 
 // Fault injection (design §3.1 Fault, §4.4): delay, drop, close, garbage, truncation, forced end code, stale serial.
@@ -7,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/plcsim"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/plcsim"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // fault runs a simulator whose hook answers fault(n) for the n-th request (1-based); n is the call count.

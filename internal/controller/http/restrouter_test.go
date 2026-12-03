@@ -30,8 +30,8 @@ import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/common"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/config"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/container"
+	"github.com/BinhMT03/device-melsec/internal/config"
+	"github.com/BinhMT03/device-melsec/internal/container"
 
 	"github.com/google/uuid"
 	"github.com/labstack/echo/v4"

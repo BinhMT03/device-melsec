@@ -10,7 +10,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/interfaces/mocks"
+	"github.com/BinhMT03/device-melsec/pkg/interfaces/mocks"
 )
 
 func secretDriver(t *testing.T, get func(sp *bsmocks.SecretProvider)) *Driver {

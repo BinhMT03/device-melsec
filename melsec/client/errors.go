@@ -1,10 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package client
 
 import (
 	"errors"
 	"fmt"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // ErrBackoff is the cause of a TransportError{Op: "dial"} that was refused without dialling (design §2.4).

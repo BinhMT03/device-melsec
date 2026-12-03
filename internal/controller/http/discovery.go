@@ -16,11 +16,11 @@ import (
 
 	"github.com/labstack/echo/v4"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/application"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/autodiscovery"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/cache"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/container"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/controller/http/correlation"
+	"github.com/BinhMT03/device-melsec/internal/application"
+	"github.com/BinhMT03/device-melsec/internal/autodiscovery"
+	"github.com/BinhMT03/device-melsec/internal/cache"
+	"github.com/BinhMT03/device-melsec/internal/container"
+	"github.com/BinhMT03/device-melsec/internal/controller/http/correlation"
 	"github.com/edgexfoundry/go-mod-bootstrap/v4/di"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/common"
 	commonDTO "github.com/edgexfoundry/go-mod-core-contracts/v4/dtos/common"

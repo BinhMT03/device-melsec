@@ -19,8 +19,8 @@ import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/dtos/responses"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/errors"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/application"
-	sdkCommon "github.com/edgexfoundry/device-sdk-go/v4/internal/common"
+	"github.com/BinhMT03/device-melsec/internal/application"
+	sdkCommon "github.com/BinhMT03/device-melsec/internal/common"
 
 	"github.com/labstack/echo/v4"
 )

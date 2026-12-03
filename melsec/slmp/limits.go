@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package slmp
 
 // Family is the PLC family (spec/06 §2.1).

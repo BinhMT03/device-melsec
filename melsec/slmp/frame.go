@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 // Package slmp is a pure codec for the SLMP / MC protocol 3E and 4E frames
 // (binary and ASCII). It does no I/O: stdlib only, no net/os/time.
 package slmp

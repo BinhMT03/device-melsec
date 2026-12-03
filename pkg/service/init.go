@@ -19,13 +19,13 @@ import (
 	"github.com/edgexfoundry/go-mod-bootstrap/v4/bootstrap/startup"
 	"github.com/edgexfoundry/go-mod-bootstrap/v4/di"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/cache"
-	sdkCommon "github.com/edgexfoundry/device-sdk-go/v4/internal/common"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/container"
-	restController "github.com/edgexfoundry/device-sdk-go/v4/internal/controller/http"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/controller/messaging"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/provision"
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	"github.com/BinhMT03/device-melsec/internal/cache"
+	sdkCommon "github.com/BinhMT03/device-melsec/internal/common"
+	"github.com/BinhMT03/device-melsec/internal/container"
+	restController "github.com/BinhMT03/device-melsec/internal/controller/http"
+	"github.com/BinhMT03/device-melsec/internal/controller/messaging"
+	"github.com/BinhMT03/device-melsec/internal/provision"
+	"github.com/BinhMT03/device-melsec/pkg/models"
 
 	"github.com/labstack/echo/v4"
 )

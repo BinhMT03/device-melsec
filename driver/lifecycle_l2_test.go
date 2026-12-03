@@ -15,11 +15,11 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/client"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/plcsim"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/interfaces/mocks"
-	sdkModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	"github.com/BinhMT03/device-melsec/melsec/client"
+	"github.com/BinhMT03/device-melsec/melsec/plcsim"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/pkg/interfaces/mocks"
+	sdkModels "github.com/BinhMT03/device-melsec/pkg/models"
 )
 
 var d0 = client.Ref{Sym: "D", No: 0}

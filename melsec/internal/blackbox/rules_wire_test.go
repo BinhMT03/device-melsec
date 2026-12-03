@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package blackbox
 
 // Rules S-01..S-05, S-24..S-27 (design §3.3): wire level. Expected results come from the rules table.
@@ -8,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // S-01: data code differs from the port setting -> no response, request logged (C06FH).

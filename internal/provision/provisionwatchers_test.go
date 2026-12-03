@@ -6,7 +6,7 @@
 package provision
 
 import (
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/cache"
+	"github.com/BinhMT03/device-melsec/internal/cache"
 	"github.com/edgexfoundry/go-mod-bootstrap/v4/bootstrap/interfaces"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/clients/logger"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/dtos"

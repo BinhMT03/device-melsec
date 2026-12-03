@@ -19,7 +19,7 @@ import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/models"
 	"github.com/google/uuid"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/cache"
+	"github.com/BinhMT03/device-melsec/internal/cache"
 )
 
 // AddDeviceProfile adds a new DeviceProfile to the Device Service and Core Metadata

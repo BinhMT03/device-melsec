@@ -8,7 +8,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/interfaces"
+	"github.com/BinhMT03/device-melsec/pkg/interfaces"
 )
 
 var validCustom = MelsecCustom{MaxGap: 0, ReconnectBackoffMin: "1s", ReconnectBackoffMax: "30s"}

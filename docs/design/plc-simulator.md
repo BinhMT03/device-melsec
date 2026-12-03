@@ -29,7 +29,7 @@ melsec/
   internal/blackbox/         test-only package (only *_test.go): simulator rule tests + client<->sim integration
 ```
 
-- Import path: `github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp` (changes on split-out; nothing else does).
+- Import path: `github.com/BinhMT03/device-melsec/melsec/slmp` (changes on split-out; nothing else does).
 - Stdlib only. `go.mod` and `Attribution.txt` do not change (the attribution check is driven by go.mod).
 - No Dockerfile in this step (non-goal).
 

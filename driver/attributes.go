@@ -11,7 +11,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/client"
+	"github.com/BinhMT03/device-melsec/melsec/client"
 )
 
 // point is one resource's parsed addressing. Bit is -1 when the attribute is absent; Length is 0 when absent.

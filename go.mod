@@ -1,4 +1,4 @@
-module github.com/edgexfoundry/device-sdk-go/v4
+module github.com/BinhMT03/device-melsec
 
 go 1.27
 

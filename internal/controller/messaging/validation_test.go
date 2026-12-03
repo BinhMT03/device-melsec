@@ -28,9 +28,9 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/config"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/container"
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/interfaces/mocks"
+	"github.com/BinhMT03/device-melsec/internal/config"
+	"github.com/BinhMT03/device-melsec/internal/container"
+	"github.com/BinhMT03/device-melsec/pkg/interfaces/mocks"
 )
 
 const (

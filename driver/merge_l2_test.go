@@ -9,8 +9,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/plcsim"
-	sdkModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	"github.com/BinhMT03/device-melsec/melsec/plcsim"
+	sdkModels "github.com/BinhMT03/device-melsec/pkg/models"
 )
 
 func rq(name, vt string, attrs map[string]any) sdkModels.CommandRequest {

@@ -10,7 +10,7 @@ import (
 
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/models"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/client"
+	"github.com/BinhMT03/device-melsec/melsec/client"
 )
 
 // entry is one registered device. invalid is a profile validation error (D-6): the device stays registered

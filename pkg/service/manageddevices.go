@@ -12,8 +12,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/cache"
-	internalCommon "github.com/edgexfoundry/device-sdk-go/v4/internal/common"
+	"github.com/BinhMT03/device-melsec/internal/cache"
+	internalCommon "github.com/BinhMT03/device-melsec/internal/common"
 	"github.com/edgexfoundry/go-mod-bootstrap/v4/bootstrap/container"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/common"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/dtos"

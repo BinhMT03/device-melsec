@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package slmp
 
 // Command bodies of the v1 set (spec/03 §2).

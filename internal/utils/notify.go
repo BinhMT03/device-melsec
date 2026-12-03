@@ -8,8 +8,8 @@ package utils
 import (
 	"context"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/container"
-	sdkModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	"github.com/BinhMT03/device-melsec/internal/container"
+	sdkModels "github.com/BinhMT03/device-melsec/pkg/models"
 	bootstrapContainer "github.com/edgexfoundry/go-mod-bootstrap/v4/bootstrap/container"
 	"github.com/edgexfoundry/go-mod-bootstrap/v4/di"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/common"
