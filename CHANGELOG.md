@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- Go module path is now `github.com/BinhMT03/device-melsec` (was the SDK's `github.com/edgexfoundry/device-sdk-go/v4`), so the module can be fetched from its own repository. Code that imported the old path must change its imports.
+- `SPDX-License-Identifier: Apache-2.0` header on every Go source under `melsec/`.
+
 ## device-melsec [1.0.0] - 2026-11-30
 
 First release of the MELSEC device service.

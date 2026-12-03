@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-# device-melsec image, built from the repo root: make docker-melsec
+# device-melsec image, built from the repo root: make docker
 # Based on the EdgeX device-simple Dockerfile (EdgeX Foundry, Apache-2.0).
 
 ARG BASE=golang:1.27-alpine3.24

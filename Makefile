@@ -19,8 +19,8 @@ ifeq ($(ENABLE_FULL_RELRO), true)
 	ENABLE_FULL_RELRO_GOFLAGS = -bindnow
 endif
 
-GOFLAGS=-ldflags "-X github.com/edgexfoundry/device-sdk-go/v4.Version=$(VERSION) \
-                  -X github.com/edgexfoundry/device-sdk-go/v4/internal/common.SDKVersion=$(SDKVERSION) \
+GOFLAGS=-ldflags "-X github.com/BinhMT03/device-melsec.Version=$(VERSION) \
+                  -X github.com/BinhMT03/device-melsec/internal/common.SDKVersion=$(SDKVERSION) \
                   $(ENABLE_FULL_RELRO_GOFLAGS)" -trimpath -mod=readonly
 
 GOTESTFLAGS?=-race
