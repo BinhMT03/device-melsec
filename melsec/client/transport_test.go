@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package client
 
 import (
@@ -9,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/mc1e"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/mc1e"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 func wantWords(t *testing.T, got []uint16, err error, want ...uint16) {

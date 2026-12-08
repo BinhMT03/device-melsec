@@ -1,10 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package client
 
 import (
 	"errors"
 	"fmt"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // op is one request in flight; encode and decode read and write its fields (design §2.3).

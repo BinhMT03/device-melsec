@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package slmp
 
 // End codes with a cited meaning (spec/05 §1-2; research/04 §3). Codes live in each module's manual, not in SLMP

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package blackbox
 
 // FuzzSimHandle (design §4.2): arbitrary bytes into the transport-free simulator core. Property: no panic, and any
@@ -6,8 +8,8 @@ package blackbox
 import (
 	"testing"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/plcsim"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/plcsim"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 func FuzzSimHandle(f *testing.F) {

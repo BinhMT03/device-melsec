@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 // Package mc1e is a pure codec for the MC protocol 1E frame, binary code, as served by the FX3U-ENET-ADP
 // [FX3-ADP §7 p.53; spec/02 §7]. No I/O: callers frame the stream with RequestLen and ResponseLen.
 package mc1e

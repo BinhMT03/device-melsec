@@ -21,9 +21,9 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/cache"
-	internalCommon "github.com/edgexfoundry/device-sdk-go/v4/internal/common"
-	sdkModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	"github.com/BinhMT03/device-melsec/internal/cache"
+	internalCommon "github.com/BinhMT03/device-melsec/internal/common"
+	sdkModels "github.com/BinhMT03/device-melsec/pkg/models"
 )
 
 var d = sdkModels.DiscoveredDevice{

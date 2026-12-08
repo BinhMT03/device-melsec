@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package plcsim
 
 import (
@@ -8,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 func hdr(f slmp.Frame, c slmp.DataCode) slmp.Header {

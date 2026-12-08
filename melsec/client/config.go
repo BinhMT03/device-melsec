@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 // Package client is the MELSEC client: one connection per PLC, 3E/4E frames through melsec/slmp and the 1E frame
 // through melsec/mc1e. It is SDK-free (stdlib + the two codecs) so melsec/ can be split out. Design:
 // docs/design/driver.md §2.
@@ -7,7 +9,7 @@ import (
 	"net"
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // Frame is the message frame (spec/02 §2, §7).

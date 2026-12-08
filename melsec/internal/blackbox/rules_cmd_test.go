@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package blackbox
 
 // Rules S-07..S-18 and S-29 (design §3.3): command, device and point-count checks, RUN gate, type name.
@@ -5,7 +7,7 @@ package blackbox
 import (
 	"testing"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // S-07: unknown or out-of-v1 command/subcommand, or a style the profile does not offer -> C059H.

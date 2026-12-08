@@ -9,7 +9,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/client"
+	"github.com/BinhMT03/device-melsec/melsec/client"
 )
 
 // TestAttributes: spec/04 §5.1, values as strings or numbers.

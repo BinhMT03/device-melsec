@@ -13,8 +13,8 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/plcsim"
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/interfaces/mocks"
+	"github.com/BinhMT03/device-melsec/melsec/plcsim"
+	"github.com/BinhMT03/device-melsec/pkg/interfaces/mocks"
 )
 
 func startSim(t *testing.T, preset string) (*plcsim.Sim, props) {

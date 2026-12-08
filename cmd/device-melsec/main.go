@@ -4,9 +4,9 @@
 package main
 
 import (
-	"github.com/edgexfoundry/device-sdk-go/v4"
-	"github.com/edgexfoundry/device-sdk-go/v4/driver"
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/startup"
+	"github.com/BinhMT03/device-melsec"
+	"github.com/BinhMT03/device-melsec/driver"
+	"github.com/BinhMT03/device-melsec/pkg/startup"
 )
 
 const serviceName string = "device-melsec"

@@ -11,8 +11,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/interfaces"
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/service"
+	"github.com/BinhMT03/device-melsec/pkg/interfaces"
+	"github.com/BinhMT03/device-melsec/pkg/service"
 )
 
 func Bootstrap(serviceKey string, serviceVersion string, driver interfaces.ProtocolDriver) {

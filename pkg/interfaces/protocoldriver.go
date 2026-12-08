@@ -14,7 +14,7 @@ package interfaces
 import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/models"
 
-	sdkModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	sdkModels "github.com/BinhMT03/device-melsec/pkg/models"
 )
 
 // ProtocolDriver is a low-level device-specific interface used by

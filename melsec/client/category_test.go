@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package client
 
 import (
@@ -5,7 +7,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 func end3(c uint16) error { return &EndError{Frame: F3E, End: c, Cmd: 0x0401, Route: slmp.OwnStation} }

@@ -18,8 +18,8 @@ import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/errors"
 	"github.com/edgexfoundry/go-mod-messaging/v4/pkg/types"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/application"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/container"
+	"github.com/BinhMT03/device-melsec/internal/application"
+	"github.com/BinhMT03/device-melsec/internal/container"
 )
 
 func MetadataSystemEventsCallback(ctx context.Context, serviceBaseName string, dic *di.Container) errors.EdgeX {

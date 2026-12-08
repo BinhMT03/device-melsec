@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package blackbox
 
 // Concurrency: several TCP clients write and read disjoint ranges in parallel (run with -race).
@@ -8,7 +10,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // clientRounds runs rounds of write/read on D[base..] and M[base..] for client i. It returns an error, never

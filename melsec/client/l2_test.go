@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package client
 
 // L2 tests: the real client against the in-process simulator melsec/plcsim over real sockets. They prove agreement
@@ -12,9 +14,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/mc1e"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/plcsim"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/mc1e"
+	"github.com/BinhMT03/device-melsec/melsec/plcsim"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 type l2variant struct {

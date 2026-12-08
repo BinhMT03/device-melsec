@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 // Classify and the category table of design §2.5, transcribed from spec/05 §2 (codes: IQR-ETH §3.5 p.452-462,
 // IQR-CPU §34.4 p.541-546, QNU-Y §5.1.4 p.63-64, FX5 §47.1 p.837-841; 1E: spec/05 §2 1E paragraph).
 

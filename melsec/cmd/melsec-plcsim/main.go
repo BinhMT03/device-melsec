@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 // Command melsec-plcsim runs the SLMP PLC simulator (docs/design/plc-simulator.md §3.5). It reproduces our reading
 // of the manuals, not PLC behaviour.
 package main
@@ -15,9 +17,9 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/mc1e"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/plcsim"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/mc1e"
+	"github.com/BinhMT03/device-melsec/melsec/plcsim"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // config holds Profile overrides and a memory preload, e.g. {"maxConns":2,"devices":{"D":1000},"preload":{"D":{"100":[1,2,3]}}}.

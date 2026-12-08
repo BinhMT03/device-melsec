@@ -10,8 +10,8 @@ import (
 
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/models"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/client"
-	sdkModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	"github.com/BinhMT03/device-melsec/melsec/client"
+	sdkModels "github.com/BinhMT03/device-melsec/pkg/models"
 )
 
 // read implements HandleReadCommands (design §3.4): the first error fails the call. Word-unit reads of one device

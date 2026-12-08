@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package blackbox
 
 // FuzzSimHandle1E (design §4.2): arbitrary bytes into Sim.Handle on the fx3 profile, no sockets. Properties: no panic;
@@ -9,9 +11,9 @@ package blackbox
 import (
 	"testing"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/mc1e"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/plcsim"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/mc1e"
+	"github.com/BinhMT03/device-melsec/melsec/plcsim"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 func FuzzSimHandle1E(f *testing.F) {

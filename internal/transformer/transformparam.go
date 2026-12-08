@@ -13,7 +13,7 @@ import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/errors"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/models"
 
-	dsModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	dsModels "github.com/BinhMT03/device-melsec/pkg/models"
 )
 
 // TransformWriteParameter performs the data transformation on incoming data

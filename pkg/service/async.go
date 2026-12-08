@@ -19,11 +19,11 @@ import (
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/dtos/requests"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/models"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/cache"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/common"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/container"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/transformer"
-	sdkModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	"github.com/BinhMT03/device-melsec/internal/cache"
+	"github.com/BinhMT03/device-melsec/internal/common"
+	"github.com/BinhMT03/device-melsec/internal/container"
+	"github.com/BinhMT03/device-melsec/internal/transformer"
+	sdkModels "github.com/BinhMT03/device-melsec/pkg/models"
 )
 
 // processAsyncResults processes readings that are pushed from

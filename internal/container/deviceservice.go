@@ -10,7 +10,7 @@ import (
 	"github.com/edgexfoundry/go-mod-bootstrap/v4/di"
 	"github.com/edgexfoundry/go-mod-core-contracts/v4/models"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/interfaces"
+	"github.com/BinhMT03/device-melsec/pkg/interfaces"
 )
 
 // DeviceServiceName contains the name of device service struct in the DIC.

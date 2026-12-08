@@ -1,9 +1,11 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package plcsim
 
 import (
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // Fault is returned by Options.OnRequest. The hook runs after decoding and before the rules (design §3.4).

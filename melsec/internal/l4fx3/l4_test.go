@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 // Package l4fx3 holds L4 tests against a real FX3U + FX3U-ENET-ADP (WI-24, design/mc1e-codec.md §4.4).
 // Every test skips unless MELSEC_L4_FX3_ADDR is set, so `make test` stays offline.
 //
@@ -17,7 +19,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/mc1e"
+	"github.com/BinhMT03/device-melsec/melsec/mc1e"
 )
 
 const timer = 0x0010 // 4 s monitoring timer, design §2

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package blackbox
 
 // Rules S-23 (monitoring timer) and S-28 (UDP request while one is in progress). Timing checks use wide bounds.
@@ -7,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/plcsim"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/plcsim"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // S-23: HonourTimer (iQ-R only), Timer != 0 and injected delay > Timer x 250 ms -> C05EH at Timer x 250 ms.

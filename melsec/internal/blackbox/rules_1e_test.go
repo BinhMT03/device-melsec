@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package blackbox
 
 // Rules S-30..S-41 of the fx3 preset (1E frame, binary, TCP; docs/design/mc1e-codec.md §3.2) and the 1E memory round
@@ -9,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/mc1e"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/plcsim"
+	"github.com/BinhMT03/device-melsec/melsec/mc1e"
+	"github.com/BinhMT03/device-melsec/melsec/plcsim"
 )
 
 // okReply is a normal 1E reply: subheader sub, end code 00H, then data.

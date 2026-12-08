@@ -23,9 +23,9 @@ import (
 	"github.com/google/uuid"
 	"github.com/panjf2000/ants/v2"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/application"
-	sdkCommon "github.com/edgexfoundry/device-sdk-go/v4/internal/common"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/container"
+	"github.com/BinhMT03/device-melsec/internal/application"
+	sdkCommon "github.com/BinhMT03/device-melsec/internal/common"
+	"github.com/BinhMT03/device-melsec/internal/container"
 
 	"github.com/spf13/cast"
 )

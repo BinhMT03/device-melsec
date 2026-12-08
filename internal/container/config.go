@@ -9,7 +9,7 @@ package container
 import (
 	"github.com/edgexfoundry/go-mod-bootstrap/v4/di"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/config"
+	"github.com/BinhMT03/device-melsec/internal/config"
 )
 
 // ConfigurationName contains the name of device service's ConfigurationStruct implementation in the DIC.

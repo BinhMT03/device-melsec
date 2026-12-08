@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 // Session policy of design §2.6: remote password (spec/05 §7), identify after connect (spec/05 §5), health check
 // (spec/05 §6). The client calls these under its mutex, except stop.
 

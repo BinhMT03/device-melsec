@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package plcsim
 
 import (
@@ -7,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/mc1e"
+	"github.com/BinhMT03/device-melsec/melsec/mc1e"
 )
 
 func fx3(t *testing.T, mod func(*Options)) *Sim { return newSim(t, "fx3", 0, mod) }

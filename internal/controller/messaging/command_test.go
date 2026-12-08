@@ -27,11 +27,11 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/cache"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/config"
-	"github.com/edgexfoundry/device-sdk-go/v4/internal/container"
-	driverMocks "github.com/edgexfoundry/device-sdk-go/v4/pkg/interfaces/mocks"
-	sdkModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	"github.com/BinhMT03/device-melsec/internal/cache"
+	"github.com/BinhMT03/device-melsec/internal/config"
+	"github.com/BinhMT03/device-melsec/internal/container"
+	driverMocks "github.com/BinhMT03/device-melsec/pkg/interfaces/mocks"
+	sdkModels "github.com/BinhMT03/device-melsec/pkg/models"
 )
 
 const (

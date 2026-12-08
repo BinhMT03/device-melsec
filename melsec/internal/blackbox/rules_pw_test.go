@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package blackbox
 
 // Rules S-06, S-19..S-22 (design §3.3): remote password lock/unlock. Lengths come from the preset (PwLen).
@@ -6,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/plcsim"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/plcsim"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 func pwStart(t *testing.T, v variant, clk *fakeClock) (*harness, string) {

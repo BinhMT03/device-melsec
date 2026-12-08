@@ -1,10 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package client
 
 import (
 	"strings"
 	"testing"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 func ref(sym string, no uint32) Ref { return Ref{Sym: sym, No: no} }

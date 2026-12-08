@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package client
 
 // L1 tests of the session policy (design §2.6, spec/05 §5-7) on a scripted peer.
@@ -13,8 +15,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/mc1e"
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/mc1e"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // Distinctive test passwords: the acceptance run greps the verbose test output for them.

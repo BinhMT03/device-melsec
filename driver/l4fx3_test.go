@@ -22,8 +22,8 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/pkg/interfaces/mocks"
-	sdkModels "github.com/edgexfoundry/device-sdk-go/v4/pkg/models"
+	"github.com/BinhMT03/device-melsec/pkg/interfaces/mocks"
+	sdkModels "github.com/BinhMT03/device-melsec/pkg/models"
 )
 
 // l4Approved is the Owner-approved write range on the bench PLC; no environment variable widens it.

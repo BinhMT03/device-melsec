@@ -1,9 +1,11 @@
+// SPDX-License-Identifier: Apache-2.0
+
 package plcsim
 
 import (
 	"fmt"
 
-	"github.com/edgexfoundry/device-sdk-go/v4/melsec/slmp"
+	"github.com/BinhMT03/device-melsec/melsec/slmp"
 )
 
 // mem is the storage of one device (design §3.3 memory model).
